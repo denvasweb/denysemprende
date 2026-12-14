@@ -98,6 +98,19 @@
   }
   .btn.primary small{color:rgba(255,255,255,.85)}
   .btn.primary .arrow{color:#fff}
+  .btn.primary{animation:saltico 2.8s ease-in-out infinite;transform-origin:center}
+  .btn.primary:hover,.btn.primary:focus-visible{animation-play-state:paused}
+  @keyframes saltico{
+    0%,72%,100%{transform:translateX(0) rotate(0deg)}
+    76%{transform:translateX(-4px) rotate(-.6deg)}
+    80%{transform:translateX(4px) rotate(.6deg)}
+    84%{transform:translateX(-3px) rotate(-.4deg)}
+    88%{transform:translateX(3px) rotate(.4deg)}
+    92%{transform:translateX(0) rotate(0deg)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .btn.primary{animation:none}
+  }
   .btn.soon{
     opacity:.65;cursor:default;box-shadow:none;
   }
