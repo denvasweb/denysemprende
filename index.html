@@ -187,38 +187,14 @@
         <span>Presencia en línea + campaña publicitaria = clientes<small>Conoce Denvasweb y sus servicios</small></span>
         <span class="arrow">→</span>
       </a>
-      <a class="btn" data-track="agenda_llamada" href="tel:+19177423657">
-        <span>Agenda tu llamada gratis<small>Llámame al 917-742-3657</small></span>
+      <a class="btn" data-track="agenda_llamada" href="https://cal.com/denys-vasquez-d3ccjx/llamada-de-estrategia-con-denvasweb" target="_blank" rel="noopener">
+        <span>Agenda tu llamada gratis<small>Escoge el día y la hora que te quede mejor</small></span>
         <span class="arrow">→</span>
       </a>
-    </div>
-  </section>
-
-  <section>
-    <p class="label">Ayudas gratis</p>
-    <div class="links">
-      <span class="btn soon" data-track="prompts_proximamente">
-        <span>Prompts que uso para mi negocio<small>Los de mis videos, listos para copiar</small></span>
-        <span class="badge">Próximamente</span>
-      </span>
-      <span class="btn soon" data-track="tutoriales_proximamente">
-        <span>Tutoriales paso a paso<small>Para conseguir clientes sin complicarte</small></span>
-        <span class="badge">Próximamente</span>
-      </span>
-    </div>
-  </section>
-
-  <section>
-    <p class="label">Productos que uso</p>
-    <div class="links">
-      <a class="btn" data-track="zerentia" href="https://zerentia.com" target="_blank" rel="noopener">
-        <span>Zerentia<small>Joyas para los que van más allá de lo ordinario</small></span>
+      <a class="btn" data-track="llamar" href="tel:+19177423657">
+        <span>Llámame<small>917-742-3657</small></span>
         <span class="arrow">→</span>
       </a>
-      <span class="btn soon" data-track="herramientas_proximamente">
-        <span>Herramientas que recomiendo<small>Las que uso todos los días en mi negocio</small></span>
-        <span class="badge">Próximamente</span>
-      </span>
     </div>
   </section>
 
@@ -227,6 +203,16 @@
     <div class="links">
       <a class="btn" data-track="academia_lista_espera" href="/academia/">
         <span>Crea tu agencia local<small>Lista de espera: consigue tu primer cliente vendiendo web + Google</small></span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Productos que uso</p>
+    <div class="links">
+      <a class="btn" data-track="zerentia" href="https://zerentia.com" target="_blank" rel="noopener">
+        <span>Zerentia<small>Joyas para los que van más allá de lo ordinario</small></span>
         <span class="arrow">→</span>
       </a>
     </div>
@@ -245,11 +231,11 @@
       var destino = el.getAttribute('href') || 'proximamente';
       if (window.gtag) {
         gtag('event', 'button_click', {button_id: boton, link_url: destino});
-        if (boton === 'agenda_llamada') gtag('event', 'generate_lead', {button_id: boton});
+        if (boton === 'agenda_llamada' || boton === 'llamar') gtag('event', 'generate_lead', {button_id: boton});
       }
       if (window.fbq) {
         fbq('trackCustom', 'ButtonClick', {button_id: boton, destination: destino});
-        if (boton === 'agenda_llamada') fbq('track', 'Lead', {content_name: 'Agenda tu llamada gratis'});
+        if (boton === 'agenda_llamada' || boton === 'llamar') fbq('track', 'Lead', {content_name: boton === 'llamar' ? 'Llámame' : 'Agenda tu llamada gratis'});
       }
     });
   });

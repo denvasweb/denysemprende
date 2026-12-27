@@ -4,9 +4,12 @@ Sitio web oficial de Denys Emprende — página de enlaces (tipo Linktree) para 
 
 ## Estructura
 
-- **Consigue clientes** — enlaces a Denvasweb (servicios) y llamada.
-- **Ayudas gratis** — prompts y tutoriales (próximamente).
-- **Productos que uso** — zerentia.com y herramientas recomendadas.
+- **Consigue clientes** — enlaces a Denvasweb (servicios), calendario de Cal.com para agendar la llamada y botón para llamar.
+- **Academia Denys Emprende** — lista de espera.
+- **Productos que uso** — zerentia.com, al final de la página.
+
+Las secciones "Próximamente" (prompts, tutoriales y herramientas) se quitaron
+por ahora; se vuelven a agregar cuando estén listas.
 
 ## Diseño
 
